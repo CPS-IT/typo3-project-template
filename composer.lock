@@ -3862,16 +3862,16 @@
         },
         {
             "name": "friendsoftwig/twigcs",
-            "version": "v6.6.1",
+            "version": "v6.7.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/friendsoftwig/twigcs.git",
-                "reference": "cebf24a0c5826ad2f6b1a56a89ea4c9648f795da"
+                "reference": "f74cacad830fe4de82f00a067d7f5da21cadf2e1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/friendsoftwig/twigcs/zipball/cebf24a0c5826ad2f6b1a56a89ea4c9648f795da",
-                "reference": "cebf24a0c5826ad2f6b1a56a89ea4c9648f795da",
+                "url": "https://api.github.com/repos/friendsoftwig/twigcs/zipball/f74cacad830fe4de82f00a067d7f5da21cadf2e1",
+                "reference": "f74cacad830fe4de82f00a067d7f5da21cadf2e1",
                 "shasum": ""
             },
             "require": {
@@ -3880,7 +3880,7 @@
                 "ext-json": "*",
                 "ext-mbstring": "*",
                 "ext-simplexml": "*",
-                "php": "~8.0.0 || ~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0",
+                "php": "~8.0.0 || ~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0",
                 "symfony/console": "^4.4 || ^5.3 || ^6.0 || ^7.0 || ^8.0",
                 "symfony/filesystem": "^4.4 || ^5.3 || ^6.0 || ^7.0 || ^8.0",
                 "symfony/finder": "^4.4 || ^5.3 || ^6.0 || ^7.0 || ^8.0"
@@ -3911,10 +3911,10 @@
             "description": "Checkstyle automation for Twig",
             "support": {
                 "issues": "https://github.com/friendsoftwig/twigcs/issues",
-                "source": "https://github.com/friendsoftwig/twigcs/tree/v6.6.1"
+                "source": "https://github.com/friendsoftwig/twigcs/tree/v6.7.0"
             },
-            "time": "2026-01-23T11:42:09+00:00",
-            "published-time": "2026-01-23T11:42:51+00:00"
+            "time": "2026-12-02T11:31:36+00:00",
+            "published-time": "2026-12-02T11:31:42+00:00"
         },
         {
             "name": "idiosyncratic/editorconfig",
